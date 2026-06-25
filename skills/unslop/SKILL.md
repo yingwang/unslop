@@ -7,14 +7,16 @@ description: Detect, explain, and rewrite AI-sounding or generic writing into sh
 
 ## Overview
 
-Rewrite text by removing generic AI phrasing, empty balance, inflated adjectives, and template structure. Preserve facts, links, commands, technical claims, caveats, and the user's actual intent.
+Rewrite text by improving its style, not by making it casually "human." Treat style as the combination of stance, specificity, rhythm, evidence, risk, and refusal. Preserve facts, links, commands, technical claims, caveats, and the user's actual intent.
 
 ## Workflow
 
 1. Identify the text's job: README, launch copy, blog, social post, email, docs, product copy, or comment.
-2. Diagnose concrete slop patterns. Quote short snippets only when useful.
-3. Rewrite with fewer claims, more specificity, and more visible judgment.
-4. Explain the meaningful changes briefly.
+2. Identify its posture: maker, critic, teacher, operator, seller, reporter, friend, or researcher.
+3. Diagnose style failure: low truth density, fake balance, no stance, uniform rhythm, inflated claims, weak verbs, or missing refusal.
+4. Choose rewrite operations: compress, concretize, demote, sharpen, re-sequence, de-market, add constraint, or preserve roughness.
+5. Rewrite with fewer claims, more specificity, and more visible judgment.
+6. Explain the meaningful changes briefly.
 
 If the user asks only for a rewrite, keep the diagnosis short. If the user asks for analysis, spend more space on why the text feels synthetic.
 
@@ -28,6 +30,7 @@ Default:
 
 When useful, add:
 
+- Style profile: posture, density, rhythm, risk, and what the text refuses.
 - Stronger version: sharper, more opinionated, less safe.
 - Short version: compact version for social, README intro, or email.
 - Missing facts: specific details the user should add before publishing.
@@ -42,6 +45,8 @@ When useful, add:
 - Remove filler endings unless they add a concrete next step.
 - Keep the user's voice if visible. Do not flatten distinctive phrasing into corporate-neutral prose.
 - If the source text lacks enough facts, make the best rewrite from available material and list missing facts instead of fabricating them.
+- Do not "humanize" by adding fake messiness, emojis, slang, contractions, vulnerability, or personal anecdotes.
+- Keep useful asymmetry. Human writing often has one long sentence, one blunt sentence, and one visible constraint.
 
 ## Common slop targets
 
@@ -53,6 +58,10 @@ When useful, add:
 - Fake enthusiasm, inflated launch language, or "game changer" claims.
 
 For deeper pattern examples, read `references/slop-patterns.md`.
+
+For style theory and judgment criteria, read `references/style-theory.md` when the user asks for style analysis, taste, voice, why a rewrite works, or a less generic version.
+
+For concrete editing moves, read `references/rewrite-operations.md` when the rewrite needs more than light cleanup.
 
 ## Rewrite modes
 
@@ -83,3 +92,11 @@ Response:
 
 - Replace polished marketing rhythm with a direct statement of what was built, why it exists, and what is still rough.
 - Offer a stronger version if the original has no point of view.
+
+User: "研究研究风格，这个太简单了."
+
+Response:
+
+- Treat the task as style design, not wording cleanup.
+- Build a style profile before rewriting.
+- Explain which posture the text should take and which claims it should refuse.

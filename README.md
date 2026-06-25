@@ -2,7 +2,7 @@
 
 `unslop` is a Codex skill for removing AI-sounding writing.
 
-It diagnoses generic phrasing, inflated claims, over-polished structure, and empty marketing language, then rewrites the text into something clearer and more human without inventing facts.
+It is not a generic "humanizer." It treats style as judgment: posture, density, rhythm, risk, refusal, and evidence. It diagnoses generic phrasing, inflated claims, over-polished structure, and empty marketing language, then rewrites the text into something clearer without inventing facts.
 
 ## What it is good for
 
@@ -11,6 +11,7 @@ It diagnoses generic phrasing, inflated claims, over-polished structure, and emp
 - Blog paragraphs with too much balance and not enough judgment
 - Social posts that read like ads
 - Emails and comments that need to sound direct but not rude
+- Style analysis when a piece feels flat but the reason is not obvious
 
 ## Install
 
@@ -55,3 +56,5 @@ unslop/
 ## Principle
 
 The skill should not fake humanity by adding invented personal details. If the source text lacks facts, it should say what is missing instead of hallucinating specificity.
+
+Good style is not more casual. Good style makes selection visible: what matters, what does not, what is rough, what is limited, and what the text refuses to claim.
