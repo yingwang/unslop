@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unslop"
+  short_description: "Detect and rewrite AI-sounding text into sharper human writing."
+  default_prompt: "Make this text less AI-sounding while preserving the useful meaning."
